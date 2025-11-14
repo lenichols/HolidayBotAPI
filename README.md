@@ -21,10 +21,13 @@ A lightweight Flask API that serves holiday-themed greetings and real-time dataâ
    cd holidaybotapi
 
 2. **Create a Virtual Environment** (or navigate to your project directory):
-   ```python3 -m venv .venv
+   ```bash
+   python3 -m venv .venv
 
 3. **Activate your Virtual Environment** (or navigate to your project directory):
-   ```source .venv/bin/activate
+   ```bash
+   source .venv/bin/activate
 
 2. **Run the API** (or navigate to your project directory):
-   ```python3 api.py (no need for flask run since main has been set)
+   ```bash
+   python3 api.py (no need for flask run since main has been set)
