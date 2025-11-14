@@ -1,0 +1,15 @@
+Flask==2.3.3
+Flask-Cors==6.0.1
+python-dotenv==1.2.1 # For reading environment variables stored in .env file
+langchain==1.0.0
+langchain_core==1.0.3
+langchain-text-splitters==1.0.0
+langchain-openai==1.0.2 # For embeddings
+unstructured==0.18.18 # Document loading
+onnxruntime==1.22.1 # chromadb dependency: on Mac use `conda install onnxruntime -c conda-forge`
+# For Windows users, install Microsoft Visual C++ Build Tools first
+# install onnxruntime before installing `chromadb`
+chromadb==0.5.0 # Vector storage
+openai==2.7.1 # For embeddings
+tiktoken==0.12.0  # For embeddings 
+
